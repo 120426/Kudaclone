@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kuda</title>
+    <meta name="description" content="The money app for Africans">
+    <meta name="author" content="Kuda">
+
+    <meta property="og:title" content="Kuda">
+    <meta property="og:description" content="The money app for Africans">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/kuda-icon.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@kudabank">
+    <meta name="twitter:image" content="/kuda-icon.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/kuda-icon.png">
+    
+    <!-- iOS PWA Meta Tags -->
+    <meta name="theme-color" content="#40196D">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Kuda">
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <!-- iOS Touch Icons (multiple sizes for different devices) -->
+    <link rel="apple-touch-icon" href="images/kuda-icon.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="images/kuda-icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/kuda-icon.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="images/kuda-icon.png">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+
+    <!-- Preload critical font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    
+    <!-- Prevent FOUC (Flash of Unstyled Content) -->
+    <style>
+      html, body, #root {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background-color: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        html, body, #root {
+          background-color: #141416;
+        }
+      }
+      /* Initial loading state */
+      #root:empty::before {
+        content: '';
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        width: 40px;
+        height: 40px;
+        margin: -20px 0 0 -20px;
+        border: 3px solid #40196D;
+        border-top-color: transparent;
+        border-radius: 50%;
+        animation: spinner 0.8s linear infinite;
+      }
+      @keyframes spinner {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+    <script type="module" crossorigin="" src="js/index-D7Rq5DNf.js"></script>
+    <link rel="stylesheet" crossorigin="" href="css/index-ac3POoWD.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="js/registerSW.js"></script><script defer="" src="js/~flock.js" data-proxy-url="/~api/analytics"></script></head>
+
+  <body>
+    <div id="root"></div>
+  
+
+</body></html>
