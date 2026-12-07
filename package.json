@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node -e \"console.log('Static build ready')\"",
+    "build": "node -e \"const fs=require('fs');fs.mkdirSync('public',{recursive:true});for(const p of ['js','css','images'])fs.cpSync(p,'public/'+p,{recursive:true,force:true});for(const f of ['index.html','sw.js','manifest.webmanifest'])fs.copyFileSync(f,'public/'+f);fs.copyFileSync('manifest.webmanifest','public/manifest.json');console.log('Static build ready')\"",
     "lint": "node --check server.js"
   },
   "dependencies": {
