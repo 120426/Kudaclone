@@ -1,0 +1,21 @@
+{
+  "name": "Kuda",
+  "short_name": "Kuda",
+  "description": "The money app for Africans",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#141416",
+  "theme_color": "#40196D",
+  "icons": [
+    {
+      "src": "/images/kuda-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/kuda-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
