@@ -632,7 +632,7 @@ wQ=({type:t="transfer",amount:e=0,recipientName:r,recipientAccount:n,recipientBa
       ]})
     ]}),
     a.jsx("div",{className:"flex-1 flex items-start justify-center overflow-auto kuda-receipt-bg",children:a.jsxs("div",{id:"receipt-content",className:"kuda-receipt-bg max-w-md w-full px-4 pt-5 pb-6 flex flex-col items-center",children:[
-      a.jsx("img",{src:"/assets/aistudio/141197-removebg-preview_cd233ebc.png",alt:"Kuda",className:"w-full h-auto object-contain kuda-receipt-logo mb-3"}),
+      a.jsx("img",{src:"/assets/aistudio/kuda-receipt-logo-highlight.png",alt:"Kuda",className:"w-full h-auto object-contain kuda-receipt-logo mb-3"}),
       a.jsx("p",{className:"text-[11px] font-bold tracking-wider uppercase text-white",children:"TRANSACTION AMOUNT"}),
       a.jsxs("h2",{className:"text-[28px] font-extrabold text-white mt-0.5 mb-4 leading-tight",children:["₦",w]}),
       a.jsxs("div",{className:"bg-white rounded-2xl w-full px-5 py-1.5 shadow-lg",children:[
@@ -674,7 +674,7 @@ wQ=({type:t="transfer",amount:e=0,recipientName:r,recipientAccount:n,recipientBa
         ]})
       ]}),
       a.jsxs("div",{className:"bg-white rounded-xl mx-auto mt-5 mb-5 px-3.5 py-2.5 flex items-center gap-2.5 max-w-[300px] shadow",children:[
-        a.jsx("div",{className:"w-8 h-8 bg-[#3D1565] rounded-[6px] flex items-center justify-center flex-shrink-0",children:a.jsx("img",{src:"/assets/aistudio/141197-removebg-preview_cd233ebc.png",alt:"Kuda",className:"w-7 h-5 object-contain kuda-receipt-logo"})}),
+        a.jsx("div",{className:"w-8 h-8 bg-[#3D1565] rounded-[6px] flex items-center justify-center flex-shrink-0",children:a.jsx("img",{src:"/assets/aistudio/kuda-receipt-logo-highlight.png",alt:"Kuda",className:"w-7 h-5 object-contain kuda-receipt-logo"})}),
         a.jsx("p",{className:"text-[#141416] text-[9.5px] font-bold leading-snug text-left",children:"Not on Kuda? Tap here to download the Kuda app. Get more out of your money, and more for your life."})
       ]}),
       a.jsxs("footer",{className:"px-1 text-center",children:[
@@ -1286,7 +1286,7 @@ PERFORMANCE OF THIS SOFTWARE.
       ]})
     ]}),
     a.jsx("div",{className:"flex-1 flex items-start justify-center overflow-auto kuda-receipt-bg",children:a.jsxs("div",{id:"receipt-content",className:"kuda-receipt-bg max-w-md w-full px-4 pt-5 pb-6 flex flex-col items-center",children:[
-      a.jsx("img",{src:"/assets/aistudio/141197-removebg-preview_cd233ebc.png",alt:"Kuda",className:"w-full h-auto object-contain kuda-receipt-logo mb-3"}),
+      a.jsx("img",{src:"/assets/aistudio/kuda-receipt-logo-highlight.png",alt:"Kuda",className:"w-full h-auto object-contain kuda-receipt-logo mb-3"}),
       a.jsx("p",{className:"text-[11px] font-bold tracking-wider uppercase text-white",children:"TRANSACTION AMOUNT"}),
       a.jsxs("h2",{className:"text-[28px] font-extrabold text-white mt-0.5 mb-4 leading-tight",children:["₦",V(c)]}),
       a.jsxs("div",{className:"bg-white rounded-2xl w-full px-5 py-1.5 shadow-lg",children:[
@@ -1324,7 +1324,7 @@ PERFORMANCE OF THIS SOFTWARE.
         ]})
       ]}),
       a.jsxs("div",{className:"bg-white rounded-xl mx-auto mt-5 mb-5 px-3.5 py-2.5 flex items-center gap-2.5 max-w-[300px] shadow",children:[
-        a.jsx("div",{className:"w-8 h-8 bg-[#3D1565] rounded-[6px] flex items-center justify-center flex-shrink-0",children:a.jsx("img",{src:"/assets/aistudio/141197-removebg-preview_cd233ebc.png",alt:"Kuda",className:"w-7 h-5 object-contain kuda-receipt-logo"})}),
+        a.jsx("div",{className:"w-8 h-8 bg-[#3D1565] rounded-[6px] flex items-center justify-center flex-shrink-0",children:a.jsx("img",{src:"/assets/aistudio/kuda-receipt-logo-highlight.png",alt:"Kuda",className:"w-7 h-5 object-contain kuda-receipt-logo"})}),
         a.jsx("p",{className:"text-[#141416] text-[9.5px] font-bold leading-snug text-left",children:"Not on Kuda? Tap here to download the Kuda app. Get more out of your money, and more for your life."})
       ]}),
       a.jsxs("footer",{className:"px-1 text-center",children:[
@@ -1487,7 +1487,7 @@ PERFORMANCE OF THIS SOFTWARE.
       ]})
     ]}),
     a.jsx("div",{className:"flex-1 flex items-start justify-center overflow-auto kuda-receipt-bg",children:a.jsxs("div",{id:"receipt-content",className:"kuda-receipt-bg max-w-md w-full px-4 pt-5 pb-6 flex flex-col items-center",children:[
-      a.jsx("img",{src:"/assets/aistudio/141197-removebg-preview_cd233ebc.png",alt:"Kuda",className:"w-full h-auto object-contain kuda-receipt-logo mb-3"}),
+      a.jsx("img",{src:"/assets/aistudio/kuda-receipt-logo-highlight.png",alt:"Kuda",className:"w-full h-auto object-contain kuda-receipt-logo mb-3"}),
       a.jsx("p",{className:"text-[11px] font-bold tracking-wider uppercase text-white",children:"TRANSACTION AMOUNT"}),
       a.jsxs("h2",{className:"text-[28px] font-extrabold text-white mt-0.5 mb-4 leading-tight",children:["₦",f(o.amount)]}),
       a.jsxs("div",{className:"bg-white rounded-2xl w-full px-5 py-1.5 shadow-lg",children:[
@@ -1525,7 +1525,7 @@ PERFORMANCE OF THIS SOFTWARE.
         ]})
       ]}),
       a.jsxs("div",{className:"bg-white rounded-xl mx-auto mt-5 mb-5 px-3.5 py-2.5 flex items-center gap-2.5 max-w-[300px] shadow",children:[
-        a.jsx("div",{className:"w-8 h-8 bg-[#3D1565] rounded-[6px] flex items-center justify-center flex-shrink-0",children:a.jsx("img",{src:"/assets/aistudio/141197-removebg-preview_cd233ebc.png",alt:"Kuda",className:"w-7 h-5 object-contain kuda-receipt-logo"})}),
+        a.jsx("div",{className:"w-8 h-8 bg-[#3D1565] rounded-[6px] flex items-center justify-center flex-shrink-0",children:a.jsx("img",{src:"/assets/aistudio/kuda-receipt-logo-highlight.png",alt:"Kuda",className:"w-7 h-5 object-contain kuda-receipt-logo"})}),
         a.jsx("p",{className:"text-[#141416] text-[9.5px] font-bold leading-snug text-left",children:"Not on Kuda? Tap here to download the Kuda app. Get more out of your money, and more for your life."})
       ]}),
       a.jsxs("footer",{className:"px-1 text-center",children:[
