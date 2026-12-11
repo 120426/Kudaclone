@@ -399,5 +399,51 @@ html:not(.dark) .kuda-view-details-link { color: #40196D; }
 .text-\[12px\] { font-size: 12px; line-height: 1.35; }
 .pt-24 { padding-top: 6rem; }
 .underline-offset-2 { text-underline-offset: 2px; }
+/* === Get Help & TOURE AI === */
+.kuda-help-icon-tile {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: #1E1E21;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+html:not(.dark) .kuda-help-icon-tile {
+  background-color: #EFEAE6;
+  color: #141416;
+}
+.kuda-help-back-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: #1E1E21;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.15s ease;
+}
+html:not(.dark) .kuda-help-back-btn {
+  background-color: #EFEAE6;
+  color: #141416;
+}
+.kuda-help-back-btn:hover { opacity: 0.85; }
+.kuda-ai-chip {
+  background-color: #1E1E21;
+  border: 1px solid #2A2A2E;
+  color: #FFFFFF;
+}
+html:not(.dark) .kuda-ai-chip {
+  background-color: #F3ECE7;
+  border: 1px solid #E5DDD7;
+  color: #141416;
+}
+.text-\[17px\] { font-size: 17px; line-height: 1.3; }
+.whitespace-pre-wrap { white-space: pre-wrap; }
+.max-w-\[84\%\] { max-width: 84%; }
+
 
 
