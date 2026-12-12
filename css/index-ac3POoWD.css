@@ -447,3 +447,173 @@ html:not(.dark) .kuda-ai-chip {
 
 
 
+
+.kuda-disclaimer-box {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background-color: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  text-align: center;
+}
+html:not(.dark) .kuda-disclaimer-box {
+  background-color: #FFFBEB;
+  border-color: #FCD34D;
+}
+.kuda-disclaimer-title {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #F59E0B;
+  margin-bottom: 4px;
+}
+html:not(.dark) .kuda-disclaimer-title {
+  color: #B45309;
+}
+.kuda-disclaimer-text {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #FDE68A;
+}
+html:not(.dark) .kuda-disclaimer-text {
+  color: #92400E;
+}
+
+.kuda-pay-plan-card {
+  border-radius: 20px;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(64, 25, 109, 0.28) 0%, rgba(123, 44, 191, 0.14) 100%);
+  border: 1px solid rgba(178, 85, 225, 0.28);
+}
+html:not(.dark) .kuda-pay-plan-card {
+  background: linear-gradient(135deg, #F6EFFC 0%, #EDE3F8 100%);
+  border-color: rgba(64, 25, 109, 0.18);
+}
+.kuda-acct-card {
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #1A1A1E;
+  border: 1px solid #2C2C32;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+html:not(.dark) .kuda-acct-card {
+  background-color: #FFFFFF;
+  border-color: #E7E1EE;
+  box-shadow: 0 10px 26px rgba(64, 25, 109, 0.08);
+}
+.kuda-acct-card-head {
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #40196D 0%, #5D269B 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.kuda-acct-card-body {
+  padding: 18px 20px 20px;
+}
+.kuda-acct-number-box {
+  border-radius: 14px;
+  padding: 14px 16px;
+  background-color: #121215;
+  border: 1px solid rgba(178, 85, 225, 0.26);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+html:not(.dark) .kuda-acct-number-box {
+  background-color: #F7F4FB;
+  border-color: rgba(64, 25, 109, 0.16);
+}
+.kuda-acct-digits {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+.kuda-copy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  background-color: #40196D;
+  color: #FFFFFF;
+  transition: transform 0.12s ease, opacity 0.15s ease;
+  flex-shrink: 0;
+}
+.kuda-copy-pill:active { transform: scale(0.96); }
+.kuda-copy-pill.copied { background-color: #16A34A; }
+.kuda-acct-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+html:not(.dark) .kuda-acct-row {
+  border-top-color: #EFEAF5;
+}
+.kuda-wa-card {
+  border-radius: 20px;
+  padding: 18px 20px;
+  background-color: #1A1A1E;
+  border: 1px solid #2C2C32;
+}
+html:not(.dark) .kuda-wa-card {
+  background-color: #FFFFFF;
+  border-color: #E7E1EE;
+}
+.kuda-wa-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.kuda-wa-step-num {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background-color: rgba(37, 211, 102, 0.16);
+  color: #25D366;
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+html:not(.dark) .kuda-wa-step-num {
+  background-color: #DCFCE7;
+  color: #15803D;
+}
+.kuda-wa-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background-color: #25D366;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-decoration: none;
+  transition: opacity 0.15s ease, transform 0.12s ease;
+}
+.kuda-wa-btn:hover { opacity: 0.94; }
+.kuda-wa-btn:active { transform: scale(0.98); }
+.kuda-wa-btn-secondary {
+  background-color: #15803D;
+}
