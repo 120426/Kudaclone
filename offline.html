@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#40196D">
+  <title>You're Offline • Kuda</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #F9F7FC;
+      --card: #FFFFFF;
+      --card-border: #EAE4F2;
+      --text: #141416;
+      --muted: #6B6675;
+      --surface: #F4EFFA;
+      --accent: #40196D;
+      --accent-2: #6228A8;
+      --badge-bg: rgba(239, 68, 68, 0.10);
+      --badge-text: #DC2626;
+      --shadow: 0 18px 44px rgba(64, 25, 109, 0.10);
+    }
+    html.dark {
+      --bg: #111114;
+      --card: #1A1A1F;
+      --card-border: #2B2B33;
+      --text: #FFFFFF;
+      --muted: #9D99A8;
+      --surface: #141418;
+      --accent: #5C2899;
+      --accent-2: #7A3EC2;
+      --badge-bg: rgba(248, 113, 113, 0.14);
+      --badge-text: #FCA5A5;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .aura {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(178, 85, 225, 0.18), transparent 55%),
+        radial-gradient(circle at 85% 85%, rgba(64, 25, 109, 0.16), transparent 45%);
+    }
+    .wrap {
+      width: 100%;
+      max-width: 400px;
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .logo-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 24px;
+      opacity: 0.92;
+    }
+    .logo-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #40196D 0%, #8E3DD4 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 900;
+      font-size: 15px;
+      letter-spacing: -0.04em;
+    }
+    .logo-text {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .card {
+      width: 100%;
+      background-color: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 28px 22px 24px;
+      box-shadow: var(--shadow);
+    }
+    .icon-stage {
+      position: relative;
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pulse-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      border: 2px solid rgba(178, 85, 225, 0.35);
+      animation: pulse 2.2s ease-out infinite;
+    }
+    .icon-core {
+      width: 72px;
+      height: 72px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, #40196D 0%, #6E30B8 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 26px rgba(64, 25, 109, 0.32);
+    }
+    @keyframes pulse {
+      0% { transform: scale(0.85); opacity: 0.8; }
+      75% { transform: scale(1.22); opacity: 0; }
+      100% { transform: scale(1.22); opacity: 0; }
+    }
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 9999px;
+      background-color: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 9999px;
+      background-color: currentColor;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .tips {
+      background-color: var(--surface);
+      border-radius: 16px;
+      padding: 14px 16px;
+      text-align: left;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .tip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .tip-num {
+      width: 20px;
+      height: 20px;
+      border-radius: 9999px;
+      background: rgba(178, 85, 225, 0.16);
+      color: #A855F7;
+      font-size: 11px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .retry-btn {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 15px 18px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .retry-btn:active { transform: scale(0.98); }
+    .retry-btn:disabled { opacity: 0.7; cursor: wait; }
+    .hint {
+      min-height: 18px;
+      margin-top: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="aura"></div>
+  <main class="wrap">
+    <div class="logo-row">
+      <div class="logo-dot">K.</div>
+      <span class="logo-text">Kuda</span>
+    </div>
+
+    <section class="card">
+      <div class="icon-stage">
+        <div class="pulse-ring"></div>
+        <div class="icon-core" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="2" y1="2" x2="22" y2="22"></line>
+            <path d="M8.5 16.5a5 5 0 0 1 7 0"></path>
+            <path d="M2 8.82a15 15 0 0 1 4.17-2.65"></path>
+            <path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76"></path>
+            <path d="M16.85 11.25a10 10 0 0 1 2.22 1.68"></path>
+            <path d="M5 13a10 10 0 0 1 5.24-2.76"></path>
+            <line x1="12" y1="20" x2="12.01" y2="20"></line>
+          </svg>
+        </div>
+      </div>
+
+      <div class="status-chip">
+        <span class="status-dot"></span>
+        <span>No Internet Connection</span>
+      </div>
+
+      <h1>You're Offline</h1>
+      <p class="subtitle">
+        Your connection dropped, so we paused live transfers and account updates to keep your money safe.
+      </p>
+
+      <div class="tips">
+        <div class="tip"><span class="tip-num">1</span><span>Turn on Mobile Data or reconnect to Wi-Fi</span></div>
+        <div class="tip"><span class="tip-num">2</span><span>Make sure Airplane Mode is turned off</span></div>
+        <div class="tip"><span class="tip-num">3</span><span>Tap Retry below once your signal is back</span></div>
+      </div>
+
+      <button id="retryBtn" class="retry-btn" type="button">
+        <span>Try Again</span>
+      </button>
+      <p id="hint" class="hint">Waiting for connection...</p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('retryBtn');
+      var hint = document.getElementById('hint');
+      function tryReconnect() {
+        btn.disabled = true;
+        btn.textContent = 'Checking Connection...';
+        hint.textContent = 'Pinging network...';
+        fetch('/manifest.webmanifest?t=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) {
+            if (r && r.ok) {
+              hint.textContent = 'Back online! Reloading...';
+              window.location.reload();
+              return;
+            }
+            throw new Error('offline');
+          })
+          .catch(function () {
+            btn.disabled = false;
+            btn.textContent = 'Try Again';
+            hint.textContent = 'Still offline — check your data or Wi-Fi.';
+          });
+      }
+      btn.addEventListener('click', tryReconnect);
+      window.addEventListener('online', function () {
+        hint.textContent = 'Connection restored! Reloading...';
+        window.location.reload();
+      });
+    })();
+  </script>
+</body>
+</html>

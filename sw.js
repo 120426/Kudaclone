@@ -1,9 +1,33 @@
-self.addEventListener('install', () => {
-  self.skipWaiting();
+const OFFLINE_CACHE = 'kuda-offline-v1';
+const OFFLINE_ASSETS = ['/offline.html', '/images/kuda-icon.png'];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(OFFLINE_CACHE)
+      .then((cache) => cache.addAll(OFFLINE_ASSETS).catch(() => {}))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(
+        keys.filter((k) => k !== OFFLINE_CACHE).map((k) => caches.delete(k))
+      ))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  if (event.request.mode !== 'navigate') return;
+  event.respondWith(
+    fetch(event.request).catch(async () => {
+      const cache = await caches.open(OFFLINE_CACHE);
+      const offlinePage = await cache.match('/offline.html');
+      return offlinePage || Response.error();
+    })
+  );
 });
 
 self.addEventListener('push', (event) => {
@@ -42,4 +66,3 @@ self.addEventListener('notificationclick', (event) => {
     })
   );
 });
-
