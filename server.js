@@ -47,6 +47,11 @@ app.get(['/manifest.webmanifest', '/manifest.json'], (_req, res) => {
   res.sendFile(path.join(__dirname, 'manifest.webmanifest'));
 });
 
+app.get(['/apple-touch-icon.png', '/apple-touch-icon-precomposed.png'], (_req, res) => {
+  res.setHeader('Content-Type', 'image/png');
+  res.sendFile(path.join(__dirname, 'apple-touch-icon.png'));
+});
+
 // Serve static assets from root and public directories
 app.use(express.static(__dirname, { etag: false, maxAge: 0 }));
 app.use(express.static(path.join(__dirname, 'public'), { etag: false, maxAge: 0 }));

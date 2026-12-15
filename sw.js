@@ -1,5 +1,5 @@
-const OFFLINE_CACHE = 'kuda-offline-v1';
-const OFFLINE_ASSETS = ['/offline.html', '/images/kuda-icon.png'];
+const OFFLINE_CACHE = 'kuda-offline-v2';
+const OFFLINE_ASSETS = ['/offline.html', '/images/kuda-icon.png', '/images/icon-192.png', '/images/apple-touch-icon-180.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
